@@ -159,10 +159,6 @@
 	path = tree-sitter-dockerfile
 	url = https://github.com/camdencheek/tree-sitter-dockerfile.git
 	shallow = true
-[submodule "treez"]
-	path = treez
-	url = https://github.com/neurocyte/treez.git
-	shallow = true
 [submodule "tree-sitter-openscad"]
 	path = tree-sitter-openscad
 	url = https://github.com/bollian/tree-sitter-openscad.git
@@ -455,3 +451,6 @@
 	path = tree-sitter-prolog
 	url = https://github.com/DataGrout/tree-sitter-grammars.git
 	shallow = true
+[submodule "treez"]
+	path = treez
+	url = https://github.com/rmehri01/treez
