@@ -227,5 +227,5 @@ fn find_query_dir(b: *std.Build, comptime lang: []const u8, comptime subdir: ?[]
     else
         null else null;
 
-    return qrydir orelse basedir ++ "/queries";
+    return qrydir orelse (basedir ++ "/queries");
 }

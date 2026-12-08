@@ -161,7 +161,7 @@
 	shallow = true
 [submodule "treez"]
 	path = treez
-	url = https://github.com/neurocyte/treez.git
+	url = https://github.com/rmehri01/treez.git
 	shallow = true
 [submodule "tree-sitter-openscad"]
 	path = tree-sitter-openscad
